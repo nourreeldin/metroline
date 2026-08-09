@@ -1,0 +1,49 @@
+name: metroline
+description: "Cairo Mass Transit Guide — Metro, LRT & Monorail"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Core Stack ---
+  get: ^4.6.6                         # State management, DI, routing, i18n
+  get_storage: ^2.1.1                 # Lightweight key-value local storage
+  sqflite: ^2.4.1                     # Local SQLite database (offline-first)
+  path: ^1.9.1                        # Path utilities for DB file location
+  supabase_flutter: ^2.8.0            # Remote dataset sync & updates
+  geolocator: ^13.0.2                 # GPS location tracking
+  dartx: ^1.2.0                       # Dart extension utilities
+
+  # --- Maps & Geo ---
+  flutter_map: ^7.0.2                 # OSM-based offline-capable map rendering
+  latlong2: ^0.9.1                    # Lat/Lng geometric utilities
+
+  # --- Notifications & Background ---
+  flutter_local_notifications: ^18.0.1 # On-device proximity arrival alerts
+
+  # --- UI & Visual Polish ---
+  google_fonts: ^6.2.1                # Hanken Grotesk, Inter, JetBrains Mono
+  flutter_svg: ^2.0.10+1              # SVG icon rendering
+  shimmer: ^3.0.0                     # Skeleton loading states
+  animate_do: ^3.3.4                  # Micro-animation library
+  gap: ^3.0.1                         # Sized gaps for cleaner layouts
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/seed/
+    - assets/icons/
+
+

@@ -1,0 +1,760 @@
+{
+  "dataset_metadata": {
+    "version": 1,
+    "released_at": "2026-08-05"
+  },
+  "transit_systems": [
+    {
+      "id": 1,
+      "name_en": "Cairo Metro",
+      "name_ar": "مترو القاهرة",
+      "type": "metro",
+      "status": "operational"
+    },
+    {
+      "id": 2,
+      "name_en": "East Nile Monorail",
+      "name_ar": "مونوريل شرق النيل",
+      "type": "monorail",
+      "status": "operational"
+    },
+    {
+      "id": 3,
+      "name_en": "Cairo LRT",
+      "name_ar": "القطار الكهربائي الخفيف",
+      "type": "lrt",
+      "status": "operational"
+    }
+  ],
+  "lines": [
+    {
+      "id": 1,
+      "system_id": 1,
+      "name_en": "Line 1 (Helwan – New El-Marg)",
+      "name_ar": "الخط الأول (حلوان – المرج الجديدة)",
+      "color_hex": "#FF4444",
+      "status": "operational",
+      "total_length_km": 44.3
+    },
+    {
+      "id": 2,
+      "system_id": 1,
+      "name_en": "Line 2 (Shubra – El Mounib)",
+      "name_ar": "الخط الثاني (شبرا – المنيب)",
+      "color_hex": "#FFAA00",
+      "status": "operational",
+      "total_length_km": 21.6
+    },
+    {
+      "id": 3,
+      "system_id": 1,
+      "name_en": "Line 3 — Cairo University Branch",
+      "name_ar": "الخط الثالث — فرع جامعة القاهرة",
+      "color_hex": "#00E5FF",
+      "status": "operational",
+      "total_length_km": 41.2
+    },
+    {
+      "id": 4,
+      "system_id": 1,
+      "name_en": "Line 3 — Rod El-Farag Corridor",
+      "name_ar": "الخط الثالث — محور روض الفرج",
+      "color_hex": "#00E5FF",
+      "status": "operational",
+      "total_length_km": 42.0
+    },
+    {
+      "id": 5,
+      "system_id": 2,
+      "name_en": "Stadium – Justice City",
+      "name_ar": "الاستاد – مدينة العدالة",
+      "color_hex": "#CC00FF",
+      "status": "operational",
+      "total_length_km": 54.0
+    },
+    {
+      "id": 6,
+      "system_id": 3,
+      "name_en": "Administrative Capital Line",
+      "name_ar": "خط العاصمة الإدارية",
+      "color_hex": "#BDFF00",
+      "status": "operational",
+      "total_length_km": 103.0
+    },
+    {
+      "id": 7,
+      "system_id": 3,
+      "name_en": "10th of Ramadan Line",
+      "name_ar": "خط العاشر من رمضان",
+      "color_hex": "#BDFF00",
+      "status": "operational",
+      "total_length_km": null
+    }
+  ],
+  "stations": [
+    {
+      "id": 1,
+      "name_en": "Helwan",
+      "name_ar": "حلوان",
+      "latitude": 29.849,
+      "longitude": 31.334,
+      "is_interchange": 0
+    },
+    {
+      "id": 2,
+      "name_en": "Ain Helwan",
+      "name_ar": "عين حلوان",
+      "latitude": 29.8515,
+      "longitude": 31.3295,
+      "is_interchange": 0
+    },
+    {
+      "id": 3,
+      "name_en": "Helwan University",
+      "name_ar": "جامعة حلوان",
+      "latitude": 29.869,
+      "longitude": 31.32,
+      "is_interchange": 0
+    },
+    {
+      "id": 4,
+      "name_en": "Wadi Hof",
+      "name_ar": "وادي حوف",
+      "latitude": 29.879,
+      "longitude": 31.313,
+      "is_interchange": 0
+    },
+    {
+      "id": 5,
+      "name_en": "Hadayek Helwan",
+      "name_ar": "حدائق حلوان",
+      "latitude": 29.897,
+      "longitude": 31.305,
+      "is_interchange": 0
+    },
+    {
+      "id": 6,
+      "name_en": "El-Maasara",
+      "name_ar": "المعصرة",
+      "latitude": 29.906,
+      "longitude": 31.299,
+      "is_interchange": 0
+    },
+    {
+      "id": 7,
+      "name_en": "Tura El-Cement",
+      "name_ar": "طرة الأسمنت",
+      "latitude": 29.923,
+      "longitude": 31.287,
+      "is_interchange": 0
+    },
+    {
+      "id": 8,
+      "name_en": "Kozzika",
+      "name_ar": "كوتسيكا",
+      "latitude": 29.931,
+      "longitude": 31.281,
+      "is_interchange": 0
+    },
+    {
+      "id": 9,
+      "name_en": "Tura El-Balad",
+      "name_ar": "طرة البلد",
+      "latitude": 29.941,
+      "longitude": 31.275,
+      "is_interchange": 0
+    },
+    {
+      "id": 10,
+      "name_en": "Maadi",
+      "name_ar": "المعادي",
+      "latitude": 29.96,
+      "longitude": 31.2576,
+      "is_interchange": 0
+    },
+    {
+      "id": 11,
+      "name_en": "Hadayek El-Maadi",
+      "name_ar": "حدائق المعادي",
+      "latitude": 29.97,
+      "longitude": 31.25,
+      "is_interchange": 0
+    },
+    {
+      "id": 12,
+      "name_en": "Dar El-Salam",
+      "name_ar": "دار السلام",
+      "latitude": 29.982,
+      "longitude": 31.242,
+      "is_interchange": 0
+    },
+    {
+      "id": 13,
+      "name_en": "El-Zahraa",
+      "name_ar": "الزهراء",
+      "latitude": 29.995,
+      "longitude": 31.231,
+      "is_interchange": 0
+    },
+    {
+      "id": 14,
+      "name_en": "Mar Girgis",
+      "name_ar": "مار جرجس",
+      "latitude": 30.006,
+      "longitude": 31.2295,
+      "is_interchange": 0
+    },
+    {
+      "id": 15,
+      "name_en": "El-Malek El-Saleh",
+      "name_ar": "الملك الصالح",
+      "latitude": 30.017,
+      "longitude": 31.231,
+      "is_interchange": 0
+    },
+    {
+      "id": 16,
+      "name_en": "Sayeda Zeinab",
+      "name_ar": "السيدة زينب",
+      "latitude": 30.029,
+      "longitude": 31.235,
+      "is_interchange": 0
+    },
+    {
+      "id": 17,
+      "name_en": "Sadat",
+      "name_ar": "السادات",
+      "latitude": 30.0444,
+      "longitude": 31.2357,
+      "is_interchange": 1
+    },
+    {
+      "id": 18,
+      "name_en": "Nasser",
+      "name_ar": "جمال عبد الناصر",
+      "latitude": 30.0536,
+      "longitude": 31.2385,
+      "is_interchange": 1
+    },
+    {
+      "id": 19,
+      "name_en": "Orabi",
+      "name_ar": "عرابي",
+      "latitude": 30.058,
+      "longitude": 31.242,
+      "is_interchange": 0
+    },
+    {
+      "id": 20,
+      "name_en": "Al-Shohadaa",
+      "name_ar": "الشهداء",
+      "latitude": 30.062,
+      "longitude": 31.246,
+      "is_interchange": 0
+    },
+    {
+      "id": 21,
+      "name_en": "Ghamra",
+      "name_ar": "غمرة",
+      "latitude": 30.07,
+      "longitude": 31.264,
+      "is_interchange": 0
+    },
+    {
+      "id": 22,
+      "name_en": "El-Demerdash",
+      "name_ar": "الدمرداش",
+      "latitude": 30.077,
+      "longitude": 31.277,
+      "is_interchange": 0
+    },
+    {
+      "id": 23,
+      "name_en": "Manshiet El-Sadr",
+      "name_ar": "منشية الصدر",
+      "latitude": 30.082,
+      "longitude": 31.287,
+      "is_interchange": 0
+    },
+    {
+      "id": 24,
+      "name_en": "Kobri El-Qobba",
+      "name_ar": "كوبري القبة",
+      "latitude": 30.087,
+      "longitude": 31.295,
+      "is_interchange": 0
+    },
+    {
+      "id": 25,
+      "name_en": "Hammamat El-Qobba",
+      "name_ar": "حمامات القبة",
+      "latitude": 30.091,
+      "longitude": 31.299,
+      "is_interchange": 0
+    },
+    {
+      "id": 26,
+      "name_en": "Saray El-Qobba",
+      "name_ar": "سراي القبة",
+      "latitude": 30.096,
+      "longitude": 31.304,
+      "is_interchange": 0
+    },
+    {
+      "id": 27,
+      "name_en": "Hadayek El-Zaitoun",
+      "name_ar": "حدائق الزيتون",
+      "latitude": 30.101,
+      "longitude": 31.31,
+      "is_interchange": 0
+    },
+    {
+      "id": 28,
+      "name_en": "Helmeyet El-Zaitoun",
+      "name_ar": "حلمية الزيتون",
+      "latitude": 30.106,
+      "longitude": 31.314,
+      "is_interchange": 0
+    },
+    {
+      "id": 29,
+      "name_en": "El-Matareyya",
+      "name_ar": "المطرية",
+      "latitude": 30.12,
+      "longitude": 31.313,
+      "is_interchange": 0
+    },
+    {
+      "id": 30,
+      "name_en": "Ain Shams",
+      "name_ar": "عين شمس",
+      "latitude": 30.131,
+      "longitude": 31.319,
+      "is_interchange": 0
+    },
+    {
+      "id": 31,
+      "name_en": "Ezbet El-Nakhl",
+      "name_ar": "عزبة النخل",
+      "latitude": 30.139,
+      "longitude": 31.323,
+      "is_interchange": 0
+    },
+    {
+      "id": 32,
+      "name_en": "El-Marg",
+      "name_ar": "المرج",
+      "latitude": 30.152,
+      "longitude": 31.338,
+      "is_interchange": 0
+    },
+    {
+      "id": 33,
+      "name_en": "New El-Marg",
+      "name_ar": "المرج الجديدة",
+      "latitude": 30.163,
+      "longitude": 31.339,
+      "is_interchange": 0
+    },
+    {
+      "id": 34,
+      "name_en": "Attaba",
+      "name_ar": "العتبة",
+      "latitude": 30.0527,
+      "longitude": 31.2466,
+      "is_interchange": 1
+    }
+  ],
+  "station_lines": [
+    {
+      "station_id": 1,
+      "line_id": 1,
+      "sequence_order": 1,
+      "branch_name": null
+    },
+    {
+      "station_id": 2,
+      "line_id": 1,
+      "sequence_order": 2,
+      "branch_name": null
+    },
+    {
+      "station_id": 3,
+      "line_id": 1,
+      "sequence_order": 3,
+      "branch_name": null
+    },
+    {
+      "station_id": 4,
+      "line_id": 1,
+      "sequence_order": 4,
+      "branch_name": null
+    },
+    {
+      "station_id": 5,
+      "line_id": 1,
+      "sequence_order": 5,
+      "branch_name": null
+    },
+    {
+      "station_id": 6,
+      "line_id": 1,
+      "sequence_order": 6,
+      "branch_name": null
+    },
+    {
+      "station_id": 7,
+      "line_id": 1,
+      "sequence_order": 7,
+      "branch_name": null
+    },
+    {
+      "station_id": 8,
+      "line_id": 1,
+      "sequence_order": 8,
+      "branch_name": null
+    },
+    {
+      "station_id": 9,
+      "line_id": 1,
+      "sequence_order": 9,
+      "branch_name": null
+    },
+    {
+      "station_id": 10,
+      "line_id": 1,
+      "sequence_order": 10,
+      "branch_name": null
+    },
+    {
+      "station_id": 11,
+      "line_id": 1,
+      "sequence_order": 11,
+      "branch_name": null
+    },
+    {
+      "station_id": 12,
+      "line_id": 1,
+      "sequence_order": 12,
+      "branch_name": null
+    },
+    {
+      "station_id": 13,
+      "line_id": 1,
+      "sequence_order": 13,
+      "branch_name": null
+    },
+    {
+      "station_id": 14,
+      "line_id": 1,
+      "sequence_order": 14,
+      "branch_name": null
+    },
+    {
+      "station_id": 15,
+      "line_id": 1,
+      "sequence_order": 15,
+      "branch_name": null
+    },
+    {
+      "station_id": 16,
+      "line_id": 1,
+      "sequence_order": 16,
+      "branch_name": null
+    },
+    {
+      "station_id": 17,
+      "line_id": 1,
+      "sequence_order": 17,
+      "branch_name": null
+    },
+    {
+      "station_id": 18,
+      "line_id": 1,
+      "sequence_order": 18,
+      "branch_name": null
+    },
+    {
+      "station_id": 19,
+      "line_id": 1,
+      "sequence_order": 19,
+      "branch_name": null
+    },
+    {
+      "station_id": 20,
+      "line_id": 1,
+      "sequence_order": 20,
+      "branch_name": null
+    },
+    {
+      "station_id": 21,
+      "line_id": 1,
+      "sequence_order": 21,
+      "branch_name": null
+    },
+    {
+      "station_id": 22,
+      "line_id": 1,
+      "sequence_order": 22,
+      "branch_name": null
+    },
+    {
+      "station_id": 23,
+      "line_id": 1,
+      "sequence_order": 23,
+      "branch_name": null
+    },
+    {
+      "station_id": 24,
+      "line_id": 1,
+      "sequence_order": 24,
+      "branch_name": null
+    },
+    {
+      "station_id": 25,
+      "line_id": 1,
+      "sequence_order": 25,
+      "branch_name": null
+    },
+    {
+      "station_id": 26,
+      "line_id": 1,
+      "sequence_order": 26,
+      "branch_name": null
+    },
+    {
+      "station_id": 27,
+      "line_id": 1,
+      "sequence_order": 27,
+      "branch_name": null
+    },
+    {
+      "station_id": 28,
+      "line_id": 1,
+      "sequence_order": 28,
+      "branch_name": null
+    },
+    {
+      "station_id": 29,
+      "line_id": 1,
+      "sequence_order": 29,
+      "branch_name": null
+    },
+    {
+      "station_id": 30,
+      "line_id": 1,
+      "sequence_order": 30,
+      "branch_name": null
+    },
+    {
+      "station_id": 31,
+      "line_id": 1,
+      "sequence_order": 31,
+      "branch_name": null
+    },
+    {
+      "station_id": 32,
+      "line_id": 1,
+      "sequence_order": 32,
+      "branch_name": null
+    },
+    {
+      "station_id": 33,
+      "line_id": 1,
+      "sequence_order": 33,
+      "branch_name": null
+    },
+    {
+      "station_id": 17,
+      "line_id": 2,
+      "sequence_order": 10,
+      "branch_name": null
+    },
+    {
+      "station_id": 34,
+      "line_id": 3,
+      "sequence_order": 22,
+      "branch_name": null
+    },
+    {
+      "station_id": 18,
+      "line_id": 3,
+      "sequence_order": 21,
+      "branch_name": null
+    }
+  ],
+  "segments": [
+    {
+      "from_station_id": 1,
+      "to_station_id": 2,
+      "line_id": 1,
+      "distance_meters": 1200,
+      "duration_seconds": 120
+    },
+    {
+      "from_station_id": 2,
+      "to_station_id": 3,
+      "line_id": 1,
+      "distance_meters": 1800,
+      "duration_seconds": 150
+    },
+    {
+      "from_station_id": 3,
+      "to_station_id": 4,
+      "line_id": 1,
+      "distance_meters": 1500,
+      "duration_seconds": 120
+    },
+    {
+      "from_station_id": 4,
+      "to_station_id": 5,
+      "line_id": 1,
+      "distance_meters": 1600,
+      "duration_seconds": 130
+    },
+    {
+      "from_station_id": 5,
+      "to_station_id": 6,
+      "line_id": 1,
+      "distance_meters": 1100,
+      "duration_seconds": 100
+    },
+    {
+      "from_station_id": 6,
+      "to_station_id": 7,
+      "line_id": 1,
+      "distance_meters": 1400,
+      "duration_seconds": 120
+    },
+    {
+      "from_station_id": 7,
+      "to_station_id": 8,
+      "line_id": 1,
+      "distance_meters": 900,
+      "duration_seconds": 90
+    },
+    {
+      "from_station_id": 8,
+      "to_station_id": 9,
+      "line_id": 1,
+      "distance_meters": 1000,
+      "duration_seconds": 100
+    },
+    {
+      "from_station_id": 9,
+      "to_station_id": 10,
+      "line_id": 1,
+      "distance_meters": 2100,
+      "duration_seconds": 150
+    },
+    {
+      "from_station_id": 10,
+      "to_station_id": 11,
+      "line_id": 1,
+      "distance_meters": 1200,
+      "duration_seconds": 100
+    },
+    {
+      "from_station_id": 11,
+      "to_station_id": 12,
+      "line_id": 1,
+      "distance_meters": 1400,
+      "duration_seconds": 110
+    },
+    {
+      "from_station_id": 12,
+      "to_station_id": 13,
+      "line_id": 1,
+      "distance_meters": 1500,
+      "duration_seconds": 120
+    },
+    {
+      "from_station_id": 13,
+      "to_station_id": 14,
+      "line_id": 1,
+      "distance_meters": 1300,
+      "duration_seconds": 110
+    },
+    {
+      "from_station_id": 14,
+      "to_station_id": 15,
+      "line_id": 1,
+      "distance_meters": 1200,
+      "duration_seconds": 100
+    },
+    {
+      "from_station_id": 15,
+      "to_station_id": 16,
+      "line_id": 1,
+      "distance_meters": 1400,
+      "duration_seconds": 110
+    },
+    {
+      "from_station_id": 16,
+      "to_station_id": 17,
+      "line_id": 1,
+      "distance_meters": 1600,
+      "duration_seconds": 120
+    },
+    {
+      "from_station_id": 17,
+      "to_station_id": 18,
+      "line_id": 1,
+      "distance_meters": 1000,
+      "duration_seconds": 90
+    },
+    {
+      "from_station_id": 18,
+      "to_station_id": 19,
+      "line_id": 1,
+      "distance_meters": 600,
+      "duration_seconds": 60
+    },
+    {
+      "from_station_id": 19,
+      "to_station_id": 20,
+      "line_id": 1,
+      "distance_meters": 700,
+      "duration_seconds": 70
+    },
+    {
+      "from_station_id": 20,
+      "to_station_id": 21,
+      "line_id": 1,
+      "distance_meters": 2000,
+      "duration_seconds": 150
+    }
+  ],
+  "fares": [
+    {
+      "system_id": 1,
+      "max_stations": 9,
+      "price_egp": 8.0
+    },
+    {
+      "system_id": 1,
+      "max_stations": 16,
+      "price_egp": 10.0
+    },
+    {
+      "system_id": 1,
+      "max_stations": 23,
+      "price_egp": 15.0
+    },
+    {
+      "system_id": 1,
+      "max_stations": 999,
+      "price_egp": 20.0
+    },
+    {
+      "system_id": 3,
+      "max_stations": 999,
+      "price_egp": 15.0
+    },
+    {
+      "system_id": 2,
+      "max_stations": 999,
+      "price_egp": 15.0
+    }
+  ]
+}
